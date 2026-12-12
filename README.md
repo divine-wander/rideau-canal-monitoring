@@ -28,7 +28,7 @@ Microsoft Azure services are used to implement an end-to-end architecture coveri
 | Sensor Simulation Repository | [rideau-canal-sensor-simulation](https://github.com/divine-wander/rideau-canal-sensor-simulation) |
 | Dashboard Repository | [rideau-canal-dashboard](https://github.com/divine-wander/rideau-canal-dashboard) |
 | Live Azure Dashboard | [Open Monitoring Dashboard](https://rideau-dashboard-mwg.azurewebsites.net) |
-| Video Demonstration | Pending recording |
+| Video Demonstration | [Watch on YouTube](https://youtu.be/VrcpxfGrqH0) |
 
 ## 3. Scenario and Problem Statement
 
@@ -502,7 +502,7 @@ The observed results confirmed successful data ingestion, aggregation, storage, 
 
 ## 17. Video Demonstration
 
-**YouTube Demonstration:** Pending recording.
+**YouTube Demonstration:** [Watch the Project Demonstration](https://youtu.be/VrcpxfGrqH0)
 
 The demonstration will cover the system architecture, sensor simulation, Azure resources, stream processing query, stored measurements, dashboard functionality and implementation challenges.
 

@@ -36,7 +36,7 @@ https://rideau-dashboard-mwg.azurewebsites.net
 
 ## Video Demonstration
 
-YouTube Video URL: 
+YouTube Video URL: [Watch on YouTube](https://youtu.be/VrcpxfGrqH0)
 
 ## Additional Resources
 
